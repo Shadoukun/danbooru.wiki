@@ -1,5 +1,6 @@
 ### Incorrect Post Count In Autocompletion
->The post count autocomplete uses for tags is often incorrect as a result of autocomplete.js using localStorage for post counts (autocomplete.js:231)
+>The post count autocomplete uses for tags is often incorrect as a result of autocomplete.js using localStorage for post counts. the total used by autocomplete is cached client-side by the browser. If the conditions for updating the count aren't met, the post count for a tag can be wrong, even though the db post count is correct.  
+>(autocomplete.js:231)
 >
 >Function to prune local storage is at autocomplete.js:25
 
