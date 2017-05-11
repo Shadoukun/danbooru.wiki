@@ -22,7 +22,12 @@ Edit lines where necessary.
 
 # test SQS:
 
-    sudo dnf install awscli  # for fedora
+    # for Fedora
+    sudo dnf install awscli
+    
+    # for Debian/Ubuntu
+    sudo apt-get install awscli
+
     aws configure            # input access key / secret key
     aws sqs list-queues
     aws sqs send-message --queue-url "$(aws sqs get-queue-url --queue-name devbooru)" --message-body "test message"
