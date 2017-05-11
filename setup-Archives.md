@@ -1,5 +1,5 @@
 
-DB:
+# DB:
     
      git clone http://github.com/r888888888/archives
      bundle install
@@ -9,7 +9,7 @@ DB:
      bundle exec rake db:setup
      psql danbooru2_archive    # test that database works
 
-SQS:
+# SQS:
 
     sign up for aws
     create new sqs queue
@@ -18,7 +18,7 @@ SQS:
     .env: configure access key / secret access key.
     foreman start
 
-test SQS:
+# test SQS:
 
     sudo dnf install awscli  # for fedora
     aws configure            # input access key / secret key
