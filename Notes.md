@@ -4,3 +4,9 @@
 >
 >Function to prune local storage is at autocomplete.js:25
 
+
+
+### 5/11/2017 Post Versions Index: "undefined method" After Expunging Post
+> Expunging two posts caused an undefined method error when opening /post_versions. 
+>
+> Error resolved after manually deleting the post version records for these posts from the archives db.
