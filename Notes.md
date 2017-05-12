@@ -7,6 +7,6 @@
 
 
 ### 5/11/2017 Post Versions Index: "undefined method" After Expunging Post
-> Expunging two posts caused an undefined method error when opening /post_versions. 
->
-> Error resolved after manually deleting the post version records for these posts from the archives db.
+> Expunging two posts caused an undefined method error when opening /post_versions. Error resolved after manually deleting the post version records for these posts from the archives db.  
+>  
+> Not sure if this will always happen after expunging posts.
