@@ -13,3 +13,5 @@
 
 ### Incorrect DB Post Count
 > DB post count seems to occasionally stop updating after changes are made. It seems to be an issue with memcached. Restarting memcached fixes the problem.
+>
+> This could also be why the page count for searches is wrong after tags are removed from a large number of images.
