@@ -10,3 +10,6 @@
 > Expunging two posts caused an undefined method error when opening /post_versions. Error resolved after manually deleting the post version records for these posts from the archives db.  
 >  
 > Not sure if this will always happen after expunging posts.
+
+### Incorrect DB Post Count
+> DB post count seems to occasionally stop updating after changes are made. It seems to be an issue with memcached. Restarting memcached fixes the problem.
